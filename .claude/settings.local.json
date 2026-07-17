@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter --version)",
+      "Bash(flutter analyze *)",
+      "Bash(mkdir -p \"C:\\\\Flutter_Project\\\\MiniMarket\\\\.claude\")",
+      "Bash(./gradlew --stop)",
+      "Bash(taskkill //F //IM java.exe //T)",
+      "Bash(rm -rf build)",
+      "Bash(flutter build *)"
+    ]
+  }
+}

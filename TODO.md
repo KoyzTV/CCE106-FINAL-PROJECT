@@ -1,0 +1,44 @@
+# Mobile-First Refactor TODO (Products / Sales / Profile)
+
+- [x] Analyze target files and root causes
+  - [x] lib/pages/products.dart
+  - [x] lib/pages/sales.dart
+  - [x] lib/pages/profile.dart
+  - [x] lib/widgets/dialogs/product_form_dialog.dart
+- [x] Rebuild Products page (mobile-first)
+  - [x] One-column-first header and controls flow
+  - [x] Search full-width
+  - [x] Filter chips wrap
+  - [x] Stats cards wrap
+  - [x] Grid via max-extent delegate (1 col: 320–480, 2 col: 481–800, 3+ tablet)
+  - [x] Pagination consistently below grid
+  - [x] Ensure cards and actions never overflow
+- [ ] Rebuild Sales page (mobile-first architecture)
+  - [ ] Phone flow: Search/Categories -> Grid -> Expandable Cart Panel
+  - [ ] Tablet/Desktop adaptive two-column layout
+  - [ ] Cart rows/totals/buttons overflow-safe
+  - [ ] Payment methods wrap
+  - [ ] No hidden controls
+- [ ] Rebuild dialogs for responsive behavior
+  - [ ] lib/widgets/dialogs/product_form_dialog.dart
+  - [ ] Checkout dialog in lib/pages/sales.dart
+  - [ ] Receipt dialog in lib/pages/sales.dart
+  - [ ] Discount dialog in lib/pages/sales.dart
+  - [ ] SafeArea + keyboard-safe + scroll-safe + non-clipped actions
+- [ ] Rebuild Profile page (mobile-first sections)
+  - [ ] Profile Header
+  - [ ] Account Information
+  - [ ] Settings
+  - [ ] About
+  - [ ] Logout button (always visible in scroll flow)
+  - [ ] Long name/email wrapping and full-width actions
+- [ ] Targeted fixed-size cleanup in scope files
+  - [ ] Remove rigid width/height assumptions and brittle rows in affected pages/dialogs
+- [ ] Validation and verification
+  - [ ] flutter clean
+  - [ ] flutter pub get
+  - [ ] dart fix --apply
+  - [ ] flutter analyze
+  - [ ] flutter run (Android)
+  - [ ] Verify: 320x568, 360x640, 375x667, 390x844, 412x915, Samsung A10, tablet
+  - [ ] Separate pre-existing issues from newly introduced issues
